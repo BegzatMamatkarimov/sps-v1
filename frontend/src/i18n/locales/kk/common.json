@@ -1,0 +1,50 @@
+{
+  "loading": "Жүктелуде…",
+  "retry": "Қайталау",
+  "cancel": "Бас тарту",
+  "confirm": "Растау",
+  "save": "Сақтау",
+  "backHome": "Басты бетке",
+  "homeOf": "Басты бет: {{role}}",
+  "theme": {
+    "label": "Тақырып",
+    "light": "Ашық",
+    "dark": "Қараңғы",
+    "system": "Жүйелік"
+  },
+  "language": {
+    "label": "Тіл",
+    "ru": "Русский",
+    "kk": "Қазақша",
+    "en": "English"
+  },
+  "roles": {
+    "STUDENT": "Студент",
+    "TEACHER": "Оқытушы",
+    "ADVISOR": "Эдвайзер",
+    "DEAN": "Деканат"
+  },
+  "table": {
+    "empty": "Деректер жоқ",
+    "rangeOf": "{{from}}–{{to}}, барлығы {{total}}",
+    "prev": "Артқа",
+    "next": "Әрі қарай",
+    "sortBy": "Сұрыптау: {{column}}"
+  },
+  "saved": "Сақталды",
+  "demoData": "Демо-деректер",
+  "removeTag": "«{{tag}}» жою",
+  "removeFile": "Алып тастау",
+  "dropzoneHint": "Файлды осы жерге сүйреңіз (PDF, PNG немесе JPG, 5 МБ-қа дейін)",
+  "uploading": "Файл жүктелуде",
+  "semester": {
+    "label": "Семестр",
+    "current": "{{name}} (ағымдағы)"
+  },
+  "riskMethod": {
+    "RULES": "Ережелер",
+    "ML": "ML моделі",
+    "hintML": "Деңгейді ML моделі есептеді",
+    "mlProbability": "ML моделі: қауіп ықтималдығы {{percent}}%"
+  }
+}

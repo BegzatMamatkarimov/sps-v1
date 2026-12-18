@@ -1,0 +1,61 @@
+{
+  "title": "Schedule",
+  "week": "Week {{from}} — {{to}}",
+  "previousWeek": "Previous week",
+  "nextWeek": "Next week",
+  "thisWeek": "This week",
+  "today": "Today",
+  "noLessons": "No lessons",
+  "weekdays": {
+    "1": "Monday",
+    "2": "Tuesday",
+    "3": "Wednesday",
+    "4": "Thursday",
+    "5": "Friday",
+    "6": "Saturday"
+  },
+  "empty": {
+    "title": "No schedule yet",
+    "student": "Your group's lessons will appear here once the dean's office enters the schedule.",
+    "teacher": "Your lessons will appear here once the dean's office enters the schedule."
+  },
+  "dean": {
+    "title": "Schedule",
+    "description": "The weekly lesson pattern of the current semester.",
+    "mode": "Show the schedule",
+    "byGroup": "By group",
+    "byTeacher": "By teacher",
+    "pick": {
+      "group": "Choose a group",
+      "teacher": "Choose a teacher"
+    },
+    "pickFirst": "Choose a group or a teacher",
+    "emptyPattern": "There are no lessons yet. Add the first one with the “+” button on the right day.",
+    "addTo": "Add a lesson: {{day}}",
+    "created": "Lesson added",
+    "saved": "Lesson saved",
+    "deleted": "Lesson deleted",
+    "cancel": "Cancel",
+    "save": "Save",
+    "overlap": {
+      "message": "That time is taken: {{list}}",
+      "group": "the group already has a lesson",
+      "teacher": "the teacher has another lesson",
+      "room": "the room is taken"
+    },
+    "dialog": {
+      "titleNew": "New lesson",
+      "titleEdit": "Lesson",
+      "offering": "Subject and group",
+      "choose": "Choose",
+      "weekday": "Day of the week",
+      "startsAt": "Starts",
+      "endsAt": "Ends",
+      "room": "Room"
+    },
+    "confirm": {
+      "title": "Delete the lesson?",
+      "confirm": "Delete"
+    }
+  }
+}

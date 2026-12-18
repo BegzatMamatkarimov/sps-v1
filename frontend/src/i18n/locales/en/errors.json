@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "validation": "Check the data you entered",
+    "unauthorized": "Wrong email or password",
+    "forbidden": "You do not have permission for this action",
+    "not_found": "Nothing found",
+    "conflict": "Data conflict, refresh the page and try again",
+    "rate_limited": "Too many attempts, try again in a minute",
+    "internal": "Something went wrong, try again later",
+    "network": "Cannot reach the server"
+  },
+  "fields": {
+    "required": "Required field",
+    "invalid": "Invalid value",
+    "too_long": "The value is too long",
+    "out_of_range": "The value is out of the allowed range",
+    "too_short": "At least 8 characters",
+    "mismatch": "Passwords do not match"
+  },
+  "loadFailed": "Could not load the data",
+  "page403": {
+    "title": "Access denied",
+    "text": "You do not have permission to view this page."
+  },
+  "page404": {
+    "title": "Page not found",
+    "text": "This page does not exist or has been moved."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "title": "My subjects",
+  "dashboard": {
+    "title": "Teacher",
+    "subjects": "My subjects",
+    "atRisk": "Students at risk",
+    "noRisk": "There are no students at risk in your groups"
+  },
+  "stats": {
+    "offerings": "Subjects",
+    "students": "Students",
+    "avgTotal": "Average total",
+    "atRisk": "At risk",
+    "atRiskSub": "in the current semester"
+  },
+  "card": {
+    "students": "Students: {{count}}",
+    "avg": "Average total: {{value}}",
+    "atRisk": "At risk: {{count}}"
+  },
+  "empty": {
+    "title": "You have no subjects in this semester",
+    "hint": "Choose another semester.",
+    "students": "There are no students in this group yet"
+  },
+  "columns": {
+    "student": "Student",
+    "group": "Group",
+    "risk": "Risk",
+    "reasons": "Reasons",
+    "rk1": "MT1",
+    "rk2": "MT2",
+    "exam": "Exam",
+    "total": "Total",
+    "letter": "Grade",
+    "attendance": "Attendance",
+    "status": "Status"
+  },
+  "offering": {
+    "back": "Back to subjects",
+    "caption": "{{group}} · {{semester}}",
+    "notFound": "Subject not found",
+    "tabs": {
+      "label": "Subject sections",
+      "gradebook": "Gradebook",
+      "attendance": "Attendance",
+      "students": "Students"
+    },
+    "crumb": "Subject"
+  },
+  "gradebook": {
+    "unsaved_one": "{{count}} unsaved change",
+    "unsaved_few": "{{count}} unsaved changes",
+    "unsaved_many": "{{count}} unsaved changes",
+    "unsaved_other": "{{count}} unsaved changes",
+    "discard": "Discard",
+    "save": "Save",
+    "saved": "Grades saved",
+    "invalid": "Enter a whole number from 0 to 100",
+    "cellLabel": "{{kind}}: {{name}}",
+    "leaveTitle": "Leave without saving?",
+    "leaveText": "Unsaved changes will be lost.",
+    "leaveGo": "Leave",
+    "hint": "Arrow keys and Tab move between cells."
+  },
+  "attendance": {
+    "date": "Date",
+    "markAll": "Mark everyone present",
+    "save": "Save",
+    "saved": "Attendance saved",
+    "counts": "Present: {{present}} · Late: {{late}} · Absent: {{absent}} · Excused: {{excused}}",
+    "unmarked": "Not marked",
+    "statusLabel": "Status of {{name}}",
+    "statuses": {
+      "PRESENT": "Present",
+      "LATE": "Late",
+      "ABSENT": "Absent",
+      "EXCUSED": "Excused"
+    }
+  }
+}

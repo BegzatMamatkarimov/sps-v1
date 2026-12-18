@@ -1,0 +1,31 @@
+version: "2"
+sql:
+  - engine: postgresql
+    schema: migrations
+    queries: queries
+    gen:
+      go:
+        package: store
+        out: internal/store
+        sql_package: pgx/v5
+        output_db_file_name: queries_db.go
+        emit_json_tags: false
+        emit_pointers_for_null_types: true
+        overrides:
+          # UUIDs travel as strings everywhere (API, services); pgx converts on the wire.
+          - db_type: uuid
+            go_type: string
+          - db_type: uuid
+            nullable: true
+            go_type:
+              type: string
+              pointer: true
+          # Every numeric column is float64 in Go (scores numeric(5,2), grade points numeric(3,2); GPA math runs
+          # on float64). A money-like numeric column in the future needs its own, narrower override.
+          - db_type: pg_catalog.numeric
+            go_type: float64
+          - db_type: pg_catalog.numeric
+            nullable: true
+            go_type:
+              type: float64
+              pointer: true

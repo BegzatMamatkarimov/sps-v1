@@ -1,0 +1,132 @@
+{
+  "dashboard": {
+    "greeting": "Hello, {{name}}",
+    "caption": "{{group}} · {{semester}}",
+    "captionNoSemester": "{{group}}"
+  },
+  "risk": {
+    "banner": "Risk of academic problems: {{level}}",
+    "ask": "Ask the assistant",
+    "question": "Why am I at risk of academic problems and what should I do?",
+    "levels": {
+      "LOW": "low",
+      "MEDIUM": "medium",
+      "HIGH": "high"
+    },
+    "reasons": {
+      "LOW_GPA": "Grade point average (GPA) is below the allowed threshold",
+      "LOW_ATTENDANCE": "Attendance is below the allowed threshold",
+      "ATTENDANCE_WARNING": "Attendance is close to the threshold, many classes were missed",
+      "DEBT": "Academic debt in “{{subject}}”"
+    }
+  },
+  "stats": {
+    "gpa": "GPA",
+    "gpaSub": "Semester: {{value}}",
+    "attendance": "Attendance",
+    "attendanceSub": "Current semester",
+    "rating": "Ranking place",
+    "ratingPlace": "{{place}} of {{of}}",
+    "ratingMode": "by GPA",
+    "points": "Achievement points",
+    "pointsSub": "{{count}} under review"
+  },
+  "trend": {
+    "title": "GPA trend",
+    "empty": "Appears after the first completed semester",
+    "emptyTitle": "No data yet",
+    "chartLabel": "GPA chart by semester",
+    "series": "GPA"
+  },
+  "currentGrades": {
+    "title": "Current grades",
+    "all": "All grades",
+    "empty": "No subjects in this semester yet"
+  },
+  "table": {
+    "subject": "Subject",
+    "rk1": "MT1",
+    "rk2": "MT2",
+    "exam": "Exam",
+    "total": "Total",
+    "letter": "Grade"
+  },
+  "events": {
+    "title": "Upcoming events",
+    "all": "All events",
+    "empty": "No upcoming events"
+  },
+  "recent": {
+    "title": "Recent achievements",
+    "add": "Add achievement",
+    "all": "All achievements",
+    "empty": "No achievements yet"
+  },
+  "grades": {
+    "title": "Grades",
+    "semesterGpa": "Semester GPA",
+    "credits": "Credits",
+    "empty": "No subjects in this semester",
+    "columns": {
+      "subject": "Subject",
+      "credits": "Credits",
+      "teacher": "Teacher",
+      "rk1": "MT1",
+      "rk2": "MT2",
+      "exam": "Exam",
+      "total": "Total",
+      "letter": "Grade",
+      "points": "Points"
+    }
+  },
+  "attendance": {
+    "title": "Attendance",
+    "overall": "Overall attendance",
+    "empty": "No classes in this semester",
+    "columns": {
+      "subject": "Subject",
+      "present": "Present",
+      "late": "Late",
+      "absent": "Absent",
+      "excused": "Excused",
+      "rate": "Attendance"
+    },
+    "level": {
+      "ok": "Normal",
+      "warning": "Below 80%",
+      "danger": "Below 70%"
+    }
+  },
+  "rating": {
+    "title": "Ranking",
+    "modeLabel": "Ranking mode",
+    "scopeLabel": "Compare with",
+    "modes": {
+      "gpa": "GPA only",
+      "gpa_plus": "GPA + achievements"
+    },
+    "scopes": {
+      "group": "Group",
+      "course": "Year"
+    },
+    "myPosition": "My place",
+    "place": "{{place}} of {{of}}",
+    "score": "Score: {{value}}",
+    "gap": "To the next place: {{value}}",
+    "first": "You are in first place",
+    "columns": {
+      "rank": "No.",
+      "student": "Student",
+      "group": "Group",
+      "gpa": "GPA",
+      "points": "Points",
+      "score": "Ranking"
+    },
+    "you": "You",
+    "empty": "The ranking is empty for now",
+    "formula": {
+      "gpa": "The ranking equals the grade point average (GPA). With equal rankings, the student with the higher GPA goes first, then alphabetical order; equal results share a place.",
+      "gpa_plus": "The ranking equals GPA plus a bonus for achievement points: the bonus grows with the number of points up to a set limit. With equal rankings, the student with the higher GPA goes first; equal results share a place."
+    }
+  }
+}

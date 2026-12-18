@@ -1,0 +1,59 @@
+# Public deployment: `make deploy` = docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build --wait
+# Caddy is the only service that publishes ports (80, 443) and gets the HTTPS certificate by itself.
+# Required in .env: SPS_DOMAIN, JWT_SECRET (random, 32+ bytes), DB_PASSWORD. See docs/deploy.md.
+services:
+  db:
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
+    # not published to the host; only the services of this file reach the database
+    ports: !reset []
+    # the second database of the development setup (sps_test) is not needed in production
+    volumes: !override
+      - sps-db:/var/lib/postgresql/data
+    restart: unless-stopped
+    networks: [sps]
+
+  api:
+    environment:
+      APP_ENV: production
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env (openssl rand -hex 32)}
+      DATABASE_URL: postgres://sps:${DB_PASSWORD:?set DB_PASSWORD in .env}@db:5432/sps?sslmode=disable
+      # the client address comes from X-Forwarded-For only when the peer is inside this network (Caddy and nginx)
+      TRUSTED_PROXIES: 172.29.0.0/24
+      ALLOW_DEMO_SEED: ${ALLOW_DEMO_SEED:-false}
+    networks: [sps]
+
+  web:
+    build:
+      args:
+        VITE_DEMO_ACCOUNTS: ${VITE_DEMO_ACCOUNTS:-false}
+    ports: !reset []
+    networks: [sps]
+
+  caddy:
+    image: caddy:2
+    depends_on:
+      web:
+        condition: service_healthy
+    environment:
+      SPS_DOMAIN: ${SPS_DOMAIN:?set SPS_DOMAIN in .env}
+    ports:
+      - '80:80'
+      - '443:443'
+      - '443:443/udp'
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    restart: unless-stopped
+    networks: [sps]
+
+networks:
+  sps:
+    ipam:
+      config:
+        - subnet: 172.29.0.0/24
+
+volumes:
+  caddy-data:
+  caddy-config:

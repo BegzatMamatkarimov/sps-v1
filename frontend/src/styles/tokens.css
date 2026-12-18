@@ -1,0 +1,91 @@
+/* Design tokens, direction v2 (docs/design-system.md#tokens). HSL triplets; components use only these names.
+   Every text and UI pair passes WCAG AA in both themes: src/styles/tokens.contrast.test.ts parses this file. */
+:root {
+  --background: 220 20% 98%;
+  --surface: 0 0% 100%;
+  --surface-2: 220 16% 96%;
+  --muted: 220 14% 94%;
+  --border: 220 13% 88%;
+  /* borders of controls (input, select, checkbox) must reach 3:1 against the surface (WCAG 1.4.11) */
+  --input: 220 9% 52%;
+  --foreground: 224 30% 8%;
+  --muted-foreground: 220 9% 38%;
+  --primary: 221 83% 46%;
+  --primary-foreground: 0 0% 100%;
+  --brand: 221 83% 46%;
+  /* status colours: text on its own 12% tint reaches 4.5:1 (docs/decisions.md #33) */
+  --success: 142 71% 25%;
+  --warning: 32 95% 29%;
+  --danger: 0 72% 42%;
+
+  /* the one accent gradient: hero stat value and brand mark only (large text, 3:1) */
+  --gradient-from: 221 83% 46%;
+  --gradient-to: 190 90% 31%;
+  --accent-gradient: linear-gradient(135deg, hsl(var(--gradient-from)), hsl(var(--gradient-to)));
+
+  /* chart series */
+  --chart-1: var(--brand);
+  --chart-2: 190 90% 35%;
+  --chart-3: 152 60% 34%;
+  --chart-4: 32 95% 43%;
+  --chart-5: 340 75% 55%;
+
+  /* Aliases for the shadcn/ui components: no second palette, only names that point at the tokens above. */
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+  --popover: var(--surface);
+  --popover-foreground: var(--foreground);
+  --secondary: var(--muted);
+  --secondary-foreground: var(--foreground);
+  --accent: var(--muted);
+  --accent-foreground: var(--foreground);
+  --destructive: var(--danger);
+  --ring: var(--brand);
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--brand);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--muted);
+  --sidebar-accent-foreground: var(--foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--brand);
+  --radius: 0.625rem;
+
+  /* elevation: cards sit on a hairline plus a soft shadow; overlays float higher */
+  --elevation-1: 0 1px 2px hsl(224 30% 8% / 0.05), 0 1px 1px hsl(224 30% 8% / 0.03);
+  --elevation-2: 0 8px 24px hsl(224 30% 8% / 0.1);
+  --shadow-popover: var(--elevation-2);
+
+  /* motion: short and purposeful; reduced-motion switches animation off in globals.css */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 360ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dark {
+  --background: 224 25% 6%;
+  --surface: 224 22% 9%;
+  --surface-2: 224 20% 12%;
+  --muted: 224 18% 15%;
+  --border: 224 16% 20%;
+  --input: 220 9% 48%;
+  --foreground: 220 20% 97%;
+  --muted-foreground: 220 12% 68%;
+  --primary: 217 91% 68%;
+  --primary-foreground: 224 30% 8%;
+  --brand: 217 91% 68%;
+  --success: 142 65% 50%;
+  --warning: 38 92% 55%;
+  --danger: 0 80% 72%;
+
+  --gradient-from: 217 91% 68%;
+  --gradient-to: 190 90% 55%;
+
+  --chart-2: 190 90% 50%;
+  --chart-3: 152 60% 48%;
+  --chart-5: 340 80% 66%;
+
+  --elevation-1: 0 1px 2px hsl(0 0% 0% / 0.3);
+  --elevation-2: 0 8px 24px hsl(0 0% 0% / 0.45);
+}

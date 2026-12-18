@@ -1,0 +1,31 @@
+{
+  "risk": {
+    "LOW": "Низкий риск",
+    "MEDIUM": "Средний риск",
+    "HIGH": "Высокий риск"
+  },
+  "achievementStatus": {
+    "PENDING": "На проверке",
+    "APPROVED": "Подтверждено",
+    "REJECTED": "Отклонено"
+  },
+  "achievementLevel": {
+    "PARTICIPANT": "Участник",
+    "FINALIST": "Финалист",
+    "PRIZE": "Призёр",
+    "WINNER": "Победитель"
+  },
+  "achievementType": {
+    "HACKATHON": "Хакатон",
+    "OLYMPIAD": "Олимпиада",
+    "CERTIFICATE": "Сертификат",
+    "PUBLICATION": "Публикация",
+    "SPORT": "Спорт"
+  },
+  "eventType": {
+    "HACKATHON": "Хакатон",
+    "OLYMPIAD": "Олимпиада",
+    "CONFERENCE": "Конференция",
+    "OTHER": "Другое"
+  }
+}

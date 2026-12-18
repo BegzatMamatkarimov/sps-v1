@@ -1,0 +1,12 @@
+node_modules
+dist
+test-results
+playwright-report
+e2e
+Dockerfile
+.dockerignore
+.env
+.env.*
+uploads
+*.md
+tsconfig.tsbuildinfo

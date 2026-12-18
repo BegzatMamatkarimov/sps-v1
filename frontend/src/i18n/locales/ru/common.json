@@ -1,0 +1,50 @@
+{
+  "loading": "Загрузка…",
+  "retry": "Повторить",
+  "cancel": "Отмена",
+  "confirm": "Подтвердить",
+  "save": "Сохранить",
+  "backHome": "На главную",
+  "homeOf": "Главная: {{role}}",
+  "theme": {
+    "label": "Тема",
+    "light": "Светлая",
+    "dark": "Тёмная",
+    "system": "Системная"
+  },
+  "language": {
+    "label": "Язык",
+    "ru": "Русский",
+    "kk": "Қазақша",
+    "en": "English"
+  },
+  "roles": {
+    "STUDENT": "Студент",
+    "TEACHER": "Преподаватель",
+    "ADVISOR": "Эдвайзер",
+    "DEAN": "Деканат"
+  },
+  "table": {
+    "empty": "Нет данных",
+    "rangeOf": "{{from}}–{{to}} из {{total}}",
+    "prev": "Назад",
+    "next": "Далее",
+    "sortBy": "Сортировать: {{column}}"
+  },
+  "saved": "Сохранено",
+  "demoData": "Демо-данные",
+  "removeTag": "Удалить «{{tag}}»",
+  "removeFile": "Убрать",
+  "dropzoneHint": "Перетащите файл сюда (PDF, PNG или JPG, до 5 МБ)",
+  "uploading": "Загрузка файла",
+  "semester": {
+    "label": "Семестр",
+    "current": "{{name}} (текущий)"
+  },
+  "riskMethod": {
+    "RULES": "Правила",
+    "ML": "Модель ML",
+    "hintML": "Уровень рассчитан моделью ML",
+    "mlProbability": "Модель ML: вероятность риска {{percent}}%"
+  }
+}

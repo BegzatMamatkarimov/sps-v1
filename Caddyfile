@@ -1,0 +1,22 @@
+# Public entrance (docker-compose.prod.yml). Caddy gets and renews the HTTPS certificate of {$SPS_DOMAIN} itself
+# (the domain must point to this server; ports 80 and 443 must be open).
+{$SPS_DOMAIN} {
+	encode zstd gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		-Server
+	}
+
+	# nginx limits bodies to 6 MB (uploads); stop larger ones at the entrance
+	request_body {
+		max_size 7MB
+	}
+
+	# nginx of the web image serves the SPA and proxies /api to the API
+	reverse_proxy web:8080 {
+		# the assistant streams its answer (server-sent events): never buffer
+		flush_interval -1
+	}
+}

@@ -1,0 +1,84 @@
+{
+  "reviews": {
+    "title": "Achievement review",
+    "tabsLabel": "Review status",
+    "tabs": {
+      "PENDING": "Pending",
+      "APPROVED": "Approved",
+      "REJECTED": "Rejected"
+    },
+    "columns": {
+      "student": "Student",
+      "title": "Title",
+      "type": "Type",
+      "level": "Level",
+      "date": "Date",
+      "submitted": "Submitted"
+    },
+    "emptyPending": "Everything is reviewed",
+    "emptyOther": "Nothing here yet",
+    "dialog": {
+      "title": "Review: {{title}}",
+      "student": "Student: {{name}}",
+      "level": "Level",
+      "points": "Points to award: {{points}}",
+      "comment": "Comment",
+      "commentHint": "Required when rejecting",
+      "close": "Close",
+      "reject": "Reject",
+      "approve": "Approve"
+    },
+    "approved": "Achievement approved",
+    "rejected": "Achievement rejected"
+  },
+  "dashboard": {
+    "title": "Group {{group}}",
+    "course": "Year {{course}}",
+    "noGroup": "No group is assigned to you"
+  },
+  "stats": {
+    "students": "Students",
+    "avgGpa": "Average GPA",
+    "attendance": "Attendance",
+    "pending": "Awaiting review"
+  },
+  "riskCard": {
+    "title": "Risk in the group"
+  },
+  "attention": {
+    "title": "Need attention",
+    "empty": "No students at risk in the group",
+    "reasons": "Reasons"
+  },
+  "waiting": {
+    "title": "Awaiting review",
+    "empty": "Everything is reviewed",
+    "all": "All reviews",
+    "columns": {
+      "student": "Student",
+      "title": "Title",
+      "type": "Type",
+      "date": "Date"
+    }
+  },
+  "students": {
+    "title": "Students",
+    "search": "Search by name or number",
+    "searchLabel": "Search students",
+    "riskLabel": "Risk",
+    "riskAll": "Any risk",
+    "empty": "No students found",
+    "emptyHint": "Change the search terms.",
+    "columns": {
+      "student": "Student",
+      "gpa": "GPA",
+      "attendance": "Attendance",
+      "risk": "Risk",
+      "points": "Points"
+    }
+  },
+  "rating": {
+    "title": "Ranking of group {{group}}",
+    "titlePlain": "Group ranking"
+  }
+}

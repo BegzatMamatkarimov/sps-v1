@@ -1,0 +1,68 @@
+{
+  "title": "Events",
+  "add": "Add event",
+  "tabs": {
+    "upcoming": "Upcoming",
+    "past": "Past"
+  },
+  "tabsLabel": "Period",
+  "search": "Search by title, organizer, tags",
+  "columns": {
+    "title": "Title",
+    "type": "Type",
+    "dates": "Dates",
+    "deadline": "Register by",
+    "format": "Format",
+    "actions": "Actions"
+  },
+  "format": {
+    "online": "Online"
+  },
+  "edit": "Edit",
+  "delete": "Delete",
+  "deleteConfirm": {
+    "title": "Delete the event?",
+    "text": "The event “{{title}}” will be deleted. Achievements linked to it are kept.",
+    "confirm": "Delete"
+  },
+  "created": "Event added",
+  "saved": "Changes saved",
+  "deleted": "Event deleted",
+  "empty": "No events found",
+  "dialog": {
+    "titleNew": "New event",
+    "titleEdit": "Edit event",
+    "type": "Type",
+    "typePlaceholder": "Choose a type",
+    "name": "Title",
+    "organizer": "Organizer",
+    "description": "Description",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "deadline": "Register by",
+    "online": "Online",
+    "city": "City",
+    "url": "Link (https)",
+    "urlHint": "An address like https://…",
+    "tags": "Tags",
+    "tagsHint": "Type a tag and press Enter (up to 8)",
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "catalog": {
+    "title": "Events",
+    "typeFilter": "Type",
+    "allTypes": "All types",
+    "openSite": "Open the site",
+    "tookPart": "I took part",
+    "deadline": "Register by {{date}}",
+    "deadlineSoon": "Register by {{date}} · days left: {{days}}",
+    "deadlineToday": "Register by {{date}} · last day today",
+    "empty": "No events found"
+  },
+  "recommended": {
+    "title": "Recommended for you",
+    "hint": "Events on topics where your grades are high.",
+    "because": "Matched: {{tags}}"
+  }
+}

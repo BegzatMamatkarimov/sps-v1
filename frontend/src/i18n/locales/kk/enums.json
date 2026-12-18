@@ -1,0 +1,31 @@
+{
+  "risk": {
+    "LOW": "Төмен қауіп",
+    "MEDIUM": "Орташа қауіп",
+    "HIGH": "Жоғары қауіп"
+  },
+  "achievementStatus": {
+    "PENDING": "Тексерілуде",
+    "APPROVED": "Расталды",
+    "REJECTED": "Қабылданбады"
+  },
+  "achievementLevel": {
+    "PARTICIPANT": "Қатысушы",
+    "FINALIST": "Финалист",
+    "PRIZE": "Жүлдегер",
+    "WINNER": "Жеңімпаз"
+  },
+  "achievementType": {
+    "HACKATHON": "Хакатон",
+    "OLYMPIAD": "Олимпиада",
+    "CERTIFICATE": "Сертификат",
+    "PUBLICATION": "Жарияланым",
+    "SPORT": "Спорт"
+  },
+  "eventType": {
+    "HACKATHON": "Хакатон",
+    "OLYMPIAD": "Олимпиада",
+    "CONFERENCE": "Конференция",
+    "OTHER": "Басқа"
+  }
+}

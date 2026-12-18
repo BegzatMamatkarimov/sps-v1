@@ -1,0 +1,31 @@
+{
+  "risk": {
+    "LOW": "Low risk",
+    "MEDIUM": "Medium risk",
+    "HIGH": "High risk"
+  },
+  "achievementStatus": {
+    "PENDING": "Pending",
+    "APPROVED": "Approved",
+    "REJECTED": "Rejected"
+  },
+  "achievementLevel": {
+    "PARTICIPANT": "Participant",
+    "FINALIST": "Finalist",
+    "PRIZE": "Prize winner",
+    "WINNER": "Winner"
+  },
+  "achievementType": {
+    "HACKATHON": "Hackathon",
+    "OLYMPIAD": "Olympiad",
+    "CERTIFICATE": "Certificate",
+    "PUBLICATION": "Publication",
+    "SPORT": "Sport"
+  },
+  "eventType": {
+    "HACKATHON": "Hackathon",
+    "OLYMPIAD": "Olympiad",
+    "CONFERENCE": "Conference",
+    "OTHER": "Other"
+  }
+}

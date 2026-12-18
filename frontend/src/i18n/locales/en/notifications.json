@@ -1,0 +1,23 @@
+{
+  "title": "Notifications",
+  "bell": "Notifications",
+  "bellWithCount": "Notifications, unread: {{count}}",
+  "markAll": "Mark all read",
+  "viewAll": "All notifications",
+  "unread": "unread",
+  "empty": "No notifications yet",
+  "emptyHint": "Achievement review results, new events and risk level changes will appear here.",
+  "loadFailed": "Could not load notifications",
+  "unknown": "New notification",
+  "kinds": {
+    "ACHIEVEMENT_REVIEWED": {
+      "APPROVED": "Your achievement “{{title}}” was approved",
+      "REJECTED": "Your achievement “{{title}}” was rejected"
+    },
+    "EVENT_CREATED": "New event: {{title}}",
+    "RISK_CHANGED": {
+      "own": "Your risk level changed: {{from}} → {{to}}",
+      "other": "{{name}}: risk level changed: {{from}} → {{to}}"
+    }
+  }
+}

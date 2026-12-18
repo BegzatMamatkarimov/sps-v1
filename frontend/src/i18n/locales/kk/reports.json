@@ -1,0 +1,10 @@
+{
+  "download": "Жүктеп алу",
+  "transcriptPdf": "Транскрипт (PDF)",
+  "transcriptXlsx": "Транскрипт (Excel)",
+  "portfolioPdf": "Жетістіктер портфолиосы (PDF)",
+  "groupPdf": "Топ бойынша есеп (PDF)",
+  "groupXlsx": "Топ бойынша есеп (Excel)",
+  "groupMenu": "Есеп",
+  "groupMenuFor": "{{name}} тобы бойынша есеп"
+}

@@ -1,0 +1,40 @@
+{
+  "back": "Back to students",
+  "notFound": "Student not found",
+  "caption": "{{group}} · No. {{number}}",
+  "stats": {
+    "gpa": "GPA",
+    "attendance": "Attendance",
+    "rating": "Place in group",
+    "ratingPlace": "{{place}} of {{of}}",
+    "points": "Achievement points"
+  },
+  "reasons": {
+    "title": "Risk reasons",
+    "none": "No reasons"
+  },
+  "tabs": {
+    "label": "Sections",
+    "grades": "Grades",
+    "trend": "GPA trend",
+    "attendance": "Attendance",
+    "achievements": "Achievements"
+  },
+  "grades": {
+    "empty": "No grades in the current semester",
+    "semesterGpa": "Semester GPA"
+  },
+  "attendance": {
+    "empty": "No attendance data"
+  },
+  "achievements": {
+    "empty": "No achievements yet",
+    "open": "Open: {{title}}",
+    "dialog": "Achievement",
+    "close": "Close"
+  },
+  "trend": {
+    "empty": "The trend appears after the first completed semester"
+  },
+  "crumb": "Student"
+}

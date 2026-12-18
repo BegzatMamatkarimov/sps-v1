@@ -1,0 +1,84 @@
+{
+  "reviews": {
+    "title": "Проверка достижений",
+    "tabsLabel": "Статус проверки",
+    "tabs": {
+      "PENDING": "На проверке",
+      "APPROVED": "Подтверждены",
+      "REJECTED": "Отклонены"
+    },
+    "columns": {
+      "student": "Студент",
+      "title": "Название",
+      "type": "Тип",
+      "level": "Уровень",
+      "date": "Дата",
+      "submitted": "Отправлено"
+    },
+    "emptyPending": "Всё проверено",
+    "emptyOther": "Здесь пока ничего нет",
+    "dialog": {
+      "title": "Проверка: {{title}}",
+      "student": "Студент: {{name}}",
+      "level": "Уровень",
+      "points": "Баллы к начислению: {{points}}",
+      "comment": "Комментарий",
+      "commentHint": "Обязателен при отклонении",
+      "close": "Закрыть",
+      "reject": "Отклонить",
+      "approve": "Подтвердить"
+    },
+    "approved": "Достижение подтверждено",
+    "rejected": "Достижение отклонено"
+  },
+  "dashboard": {
+    "title": "Группа {{group}}",
+    "course": "{{course}} курс",
+    "noGroup": "За вами не закреплена группа"
+  },
+  "stats": {
+    "students": "Студенты",
+    "avgGpa": "Средний GPA",
+    "attendance": "Посещаемость",
+    "pending": "Ждут проверки"
+  },
+  "riskCard": {
+    "title": "Риск в группе"
+  },
+  "attention": {
+    "title": "Требуют внимания",
+    "empty": "В группе нет студентов в зоне риска",
+    "reasons": "Причины"
+  },
+  "waiting": {
+    "title": "Ждут проверки",
+    "empty": "Все проверено",
+    "all": "Все проверки",
+    "columns": {
+      "student": "Студент",
+      "title": "Название",
+      "type": "Тип",
+      "date": "Дата"
+    }
+  },
+  "students": {
+    "title": "Студенты",
+    "search": "Поиск по имени или номеру",
+    "searchLabel": "Поиск студента",
+    "riskLabel": "Риск",
+    "riskAll": "Любой риск",
+    "empty": "Студенты не найдены",
+    "emptyHint": "Измените условия поиска.",
+    "columns": {
+      "student": "Студент",
+      "gpa": "GPA",
+      "attendance": "Посещаемость",
+      "risk": "Риск",
+      "points": "Баллы"
+    }
+  },
+  "rating": {
+    "title": "Рейтинг группы {{group}}",
+    "titlePlain": "Рейтинг группы"
+  }
+}

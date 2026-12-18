@@ -1,0 +1,10 @@
+{
+  "download": "Download",
+  "transcriptPdf": "Transcript (PDF)",
+  "transcriptXlsx": "Transcript (Excel)",
+  "portfolioPdf": "Achievements portfolio (PDF)",
+  "groupPdf": "Group report (PDF)",
+  "groupXlsx": "Group report (Excel)",
+  "groupMenu": "Report",
+  "groupMenuFor": "Report for group {{name}}"
+}

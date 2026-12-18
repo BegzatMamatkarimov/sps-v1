@@ -1,0 +1,11 @@
+bin
+tmp
+*.test
+*.out
+Dockerfile
+.dockerignore
+.env
+.env.*
+uploads
+*.md
+tsconfig.tsbuildinfo

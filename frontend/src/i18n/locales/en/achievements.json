@@ -1,0 +1,114 @@
+{
+  "title": "Achievements",
+  "add": "Add achievement",
+  "tabs": {
+    "ALL": "All",
+    "PENDING": "Pending",
+    "APPROVED": "Approved",
+    "REJECTED": "Rejected"
+  },
+  "statusTabsLabel": "Achievement status",
+  "typeFilter": "Type",
+  "allTypes": "All types",
+  "summary": "Points for approved achievements",
+  "points": "+{{points}} pts",
+  "projectLink": "Project on GitHub",
+  "rejectedComment": "Advisor's comment: {{comment}}",
+  "actions": "Actions",
+  "edit": "Edit",
+  "delete": "Delete",
+  "deleteConfirm": {
+    "title": "Delete the achievement?",
+    "text": "The achievement “{{title}}” will be deleted permanently.",
+    "confirm": "Delete"
+  },
+  "deleted": "Achievement deleted",
+  "empty": {
+    "title": "No achievements yet",
+    "text": "Add your first achievement so that your advisor can review it."
+  },
+  "emptyFiltered": {
+    "title": "Nothing found",
+    "text": "There are no achievements for the selected filters."
+  },
+  "form": {
+    "titleNew": "New achievement",
+    "titleEdit": "Edit achievement",
+    "sections": {
+      "basics": "Basics",
+      "hackathon": "Hackathon project",
+      "proof": "Proof"
+    },
+    "fields": {
+      "type": "Type",
+      "typePlaceholder": "Choose a type",
+      "title": "Title",
+      "date": "Date",
+      "level": "Level",
+      "levelPlaceholder": "Choose a level",
+      "levels": {
+        "PARTICIPANT": "Participant",
+        "FINALIST": "Finalist",
+        "PRIZE": "Prize place",
+        "WINNER": "Winner"
+      },
+      "description": "Description",
+      "teamName": "Team name",
+      "teamMembers": "Team members",
+      "teamMembersHint": "Type a name and press Enter",
+      "projectName": "Project name",
+      "projectDescription": "Project description",
+      "githubUrl": "GitHub link",
+      "githubHint": "An address like https://github.com/…",
+      "demoUrl": "Demo link",
+      "file": "Proof file",
+      "chooseFile": "Choose a file",
+      "event": "Catalog event",
+      "eventNone": "No event",
+      "eventPlaceholder": "Choose an event"
+    },
+    "cancel": "Cancel",
+    "submit": "Submit for review",
+    "save": "Save changes",
+    "rejectedNote": "This achievement was rejected. After you save it, it goes back to your advisor for review.",
+    "sent": "Sent to your advisor",
+    "saved": "Changes saved",
+    "approvedLocked": "An approved achievement cannot be changed."
+  },
+  "detail": {
+    "back": "All achievements",
+    "details": "Details",
+    "fields": {
+      "type": "Type",
+      "date": "Date",
+      "level": "Level",
+      "points": "Points",
+      "description": "Description",
+      "event": "Event"
+    },
+    "hackathon": {
+      "title": "Hackathon",
+      "team": "Team",
+      "members": "Members",
+      "project": "Project",
+      "description": "Project description",
+      "github": "GitHub",
+      "demo": "Demo"
+    },
+    "proof": {
+      "title": "Proof",
+      "view": "Open the file",
+      "none": "No file attached"
+    },
+    "review": {
+      "title": "Review",
+      "decision": "Decision",
+      "reviewer": "Reviewed by",
+      "date": "Review date",
+      "comment": "Comment",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "deleted": "Achievement deleted"
+  }
+}

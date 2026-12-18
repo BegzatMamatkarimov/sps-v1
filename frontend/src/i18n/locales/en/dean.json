@@ -1,0 +1,539 @@
+{
+  "analytics": {
+    "title": "Analytics",
+    "stats": {
+      "students": "Students",
+      "avgGpa": "Average GPA",
+      "attendance": "Attendance",
+      "atRisk": "At risk",
+      "atRiskSub": "medium and high risk"
+    },
+    "groups": {
+      "title": "Groups",
+      "columns": {
+        "group": "Group",
+        "course": "Year",
+        "students": "Students",
+        "avgGpa": "Average GPA",
+        "attendance": "Attendance",
+        "risk": "Risk",
+        "points": "Points",
+        "report": "Report"
+      },
+      "empty": "No groups yet",
+      "open": "Students of group {{name}}"
+    },
+    "distribution": {
+      "title": "Grade distribution",
+      "series": "Grades",
+      "empty": "There are no final grades in this semester yet"
+    },
+    "byType": {
+      "title": "Achievements by type",
+      "series": "Approved",
+      "empty": "No approved achievements yet"
+    },
+    "top": {
+      "title": "Top students",
+      "empty": "The ranking is empty for now",
+      "columns": {
+        "place": "Place",
+        "student": "Student",
+        "group": "Group",
+        "gpa": "GPA",
+        "points": "Points",
+        "score": "Ranking score"
+      }
+    }
+  },
+  "students": {
+    "title": "Students",
+    "search": "Search by name or number",
+    "searchLabel": "Search students",
+    "groupLabel": "Group",
+    "groupAll": "All groups",
+    "riskLabel": "Risk",
+    "riskAll": "Any risk",
+    "empty": "No students found",
+    "emptyHint": "Change the search terms.",
+    "columns": {
+      "student": "Student",
+      "group": "Group",
+      "gpa": "GPA",
+      "attendance": "Attendance",
+      "risk": "Risk",
+      "points": "Points"
+    }
+  },
+  "users": {
+    "title": "Users",
+    "add": "Add user",
+    "searchLabel": "Search",
+    "search": "Name or email",
+    "roleLabel": "Role",
+    "roleAll": "All roles",
+    "statusLabel": "Status",
+    "statusAll": "All statuses",
+    "statusActive": "Active",
+    "statusInactive": "Disabled",
+    "empty": "No users found",
+    "emptyHint": "Change the search terms.",
+    "columns": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "group": "Group",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Disabled"
+    },
+    "actions": {
+      "edit": "Edit",
+      "resetPassword": "Reset password",
+      "deactivate": "Disable",
+      "activate": "Enable"
+    },
+    "dialog": {
+      "titleNew": "New user",
+      "titleEdit": "Edit user",
+      "role": "Role",
+      "rolePlaceholder": "Choose a role",
+      "roleFixed": "The role cannot be changed after creation.",
+      "email": "Email",
+      "fullName": "Full name",
+      "group": "Group",
+      "groupPlaceholder": "Choose a group",
+      "studentNumber": "Student number",
+      "cancel": "Cancel",
+      "save": "Save",
+      "create": "Create"
+    },
+    "created": "User created",
+    "saved": "Changes saved",
+    "activated": "User enabled",
+    "deactivated": "User disabled",
+    "confirm": {
+      "deactivate": {
+        "title": "Disable the user?",
+        "text": "{{name}} will no longer be able to sign in and current sessions will be closed. Data is kept.",
+        "confirm": "Disable"
+      },
+      "activate": {
+        "title": "Enable the user?",
+        "text": "{{name}} will be able to sign in again.",
+        "confirm": "Enable"
+      },
+      "reset": {
+        "title": "Reset the password?",
+        "text": "A new password will be created for {{name}}. The old one will stop working.",
+        "confirm": "Reset"
+      }
+    },
+    "password": {
+      "title": "Temporary password",
+      "text": "Give the password to {{name}}. It is shown once and is not stored anywhere else.",
+      "label": "Password",
+      "copy": "Copy",
+      "copied": "Copied",
+      "copyFailed": "Could not copy",
+      "close": "Done"
+    }
+  },
+  "structure": {
+    "title": "Structure",
+    "tabsLabel": "Structure sections",
+    "tabs": {
+      "groups": "Groups",
+      "subjects": "Subjects",
+      "semesters": "Semesters",
+      "offerings": "Teaching assignments"
+    },
+    "actions": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "rowMenu": "Actions"
+    },
+    "blocked": "Cannot delete. Related data is in the way — {{list}}.",
+    "deleted": "Deleted",
+    "saved": "Saved",
+    "created": "Created",
+    "blockers": {
+      "students": "students",
+      "offerings": "teaching assignments",
+      "grades": "grades",
+      "attendance": "attendance marks",
+      "current": "current semester"
+    },
+    "cancel": "Cancel",
+    "save": "Save",
+    "create": "Create",
+    "groups": {
+      "add": "Add group",
+      "empty": "No groups yet",
+      "emptyHint": "Add the first group.",
+      "columns": {
+        "name": "Name",
+        "course": "Year",
+        "advisor": "Advisor",
+        "students": "Students"
+      },
+      "dialog": {
+        "titleNew": "New group",
+        "titleEdit": "Edit group",
+        "name": "Name",
+        "course": "Year",
+        "coursePlaceholder": "Choose a year",
+        "advisor": "Advisor",
+        "advisorNone": "No advisor"
+      },
+      "confirm": {
+        "title": "Delete the group?",
+        "text": "Group {{name}} will be deleted. This cannot be undone.",
+        "confirm": "Delete"
+      }
+    },
+    "subjects": {
+      "add": "Add subject",
+      "empty": "No subjects yet",
+      "emptyHint": "Add the first subject.",
+      "columns": {
+        "code": "Code",
+        "name": "Name",
+        "credits": "Credits",
+        "offerings": "Assignments"
+      },
+      "dialog": {
+        "titleNew": "New subject",
+        "titleEdit": "Edit subject",
+        "code": "Code",
+        "name": "Name",
+        "credits": "Credits",
+        "creditsHint": "From 1 to 10"
+      },
+      "confirm": {
+        "title": "Delete the subject?",
+        "text": "Subject {{name}} will be deleted. This cannot be undone.",
+        "confirm": "Delete"
+      }
+    },
+    "semesters": {
+      "add": "Add semester",
+      "empty": "No semesters yet",
+      "emptyHint": "Add the first semester.",
+      "columns": {
+        "name": "Name",
+        "dates": "Dates",
+        "status": "Status"
+      },
+      "current": "Current",
+      "makeCurrent": "Make current",
+      "dialog": {
+        "titleNew": "New semester",
+        "titleEdit": "Edit semester",
+        "name": "Name",
+        "startDate": "Start",
+        "endDate": "End",
+        "isCurrent": "Current semester",
+        "isCurrentHint": "Only one semester can be current: the previous one stops being current."
+      },
+      "confirm": {
+        "title": "Delete the semester?",
+        "text": "Semester {{name}} will be deleted. This cannot be undone.",
+        "confirm": "Delete"
+      }
+    },
+    "offerings": {
+      "add": "Add teaching assignment",
+      "empty": "No teaching assignments",
+      "emptyHint": "Change the filters or add a teaching assignment.",
+      "semesterLabel": "Semester",
+      "semesterAll": "All semesters",
+      "groupLabel": "Group",
+      "groupAll": "All groups",
+      "columns": {
+        "subject": "Subject",
+        "group": "Group",
+        "teacher": "Teacher",
+        "semester": "Semester"
+      },
+      "dialog": {
+        "titleNew": "New teaching assignment",
+        "titleEdit": "Edit teaching assignment",
+        "subject": "Subject",
+        "group": "Group",
+        "teacher": "Teacher",
+        "semester": "Semester",
+        "choose": "Choose"
+      },
+      "confirm": {
+        "title": "Delete the teaching assignment?",
+        "text": "Teaching assignment {{name}} will be deleted. This cannot be undone.",
+        "confirm": "Delete"
+      }
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "tabsLabel": "Settings sections",
+    "tabs": {
+      "weights": "Grade weights",
+      "risk": "Risk",
+      "rating": "Ranking",
+      "scale": "Grade scale",
+      "points": "Achievement points",
+      "assistant": "Assistant"
+    },
+    "save": "Save",
+    "saved": "Settings saved",
+    "loadError": "Could not load the settings",
+    "intro": {
+      "weights": "What the final grade is made of. The weights must add up to 1.",
+      "risk": "Thresholds at which a student enters the risk zone.",
+      "rating": "How achievement points affect the ranking.",
+      "scale": "Ranges of the final score and their letter grades. The ranges must cover 0–100 without gaps or overlaps.",
+      "points": "How many points a student gets for an approved achievement. Points already awarded do not change.",
+      "assistant": "Which AI providers are connected and how they answered in the last hour. The server sets the provider order; a student can choose a model in the chat."
+    },
+    "fields": {
+      "score_weights": {
+        "rk1": "MT1 weight",
+        "rk2": "MT2 weight",
+        "exam": "Exam weight"
+      },
+      "risk": {
+        "gpa_low": "GPA below",
+        "att_low": "Attendance below, %",
+        "att_warn": "Warn when attendance is below, %",
+        "debt_below": "Academic debt: total below"
+      },
+      "rating": {
+        "bonus_max": "Maximum bonus to GPA",
+        "points_cap": "Achievement points cap"
+      }
+    },
+    "hints": {
+      "risk": {
+        "gpa_low": "Cumulative GPA below this value means risk.",
+        "att_low": "Attendance below this means risk.",
+        "att_warn": "Attendance below this triggers a warning (not lower than the risk threshold).",
+        "debt_below": "A completed subject with a total below this is an academic debt."
+      },
+      "rating": {
+        "bonus_max": "The “GPA + points” mode.",
+        "points_cap": "Points above the cap give no extra bonus."
+      }
+    },
+    "weightsSum": "Sum of weights: {{sum}}",
+    "weightsSumBad": "The weights must add up to 1",
+    "errors": {
+      "value": "The values are inconsistent. Check the fields.",
+      "invalidNumber": "Enter a number"
+    },
+    "scale": {
+      "columns": {
+        "min": "From",
+        "max": "To",
+        "letter": "Grade",
+        "points": "GPA points",
+        "actions": "Actions"
+      },
+      "add": "Add range",
+      "remove": "Remove range {{n}}",
+      "row": "Range {{n}}",
+      "problems": {
+        "invalid": "Range {{n}}: the bounds must be whole numbers from 0 to 100",
+        "inverted": "Range {{n}}: “To” is less than “From”",
+        "gap": "Scores are not covered starting from {{from}}",
+        "overlap": "Ranges overlap at {{at}}",
+        "start": "The scale must start at 0",
+        "end": "The scale must end at 100",
+        "letter": "Range {{n}}: enter a grade",
+        "points": "Range {{n}}: GPA points must be a number not less than 0",
+        "server": "The server rejected the scale"
+      }
+    },
+    "points": {
+      "type": "Type",
+      "cell": "{{type}}, {{level}}"
+    },
+    "riskMethod": {
+      "title": "Risk assessment method",
+      "intro": "Determines how the risk level is calculated on all screens.",
+      "label": "Method",
+      "hint": {
+        "RULES": "Thresholds from the “Risk” tab. Transparent and explainable.",
+        "ML": "A trained model estimates the probability of risk. The reasons still come from the rules."
+      },
+      "apply": "Apply the method"
+    },
+    "assistant": {
+      "columns": {
+        "provider": "Provider",
+        "model": "Model",
+        "state": "State",
+        "lastOk": "Last success",
+        "ok": "Successes / hour",
+        "fail": "Errors / hour"
+      },
+      "state": {
+        "ok": "Working",
+        "notConfigured": "Not configured"
+      },
+      "error": {
+        "rate_limited": "Rate limit",
+        "unavailable": "Unavailable",
+        "error": "Error"
+      },
+      "empty": "No providers are configured"
+    }
+  },
+  "riskModel": {
+    "title": "Risk model",
+    "description": "Comparison of the trained model and the rules on an independent test cohort.",
+    "loadError": "Could not load the model",
+    "compareError": "Could not load the comparison",
+    "dataNote": "Data: {{source}}. Training: {{trainN}}, test: {{testN}} students, risk share {{rate}}%.",
+    "sources": {
+      "synthetic": "synthetic"
+    },
+    "cards": {
+      "ml": "ML model",
+      "rules": "Rules",
+      "sample": "{{n}} students, of which at risk: {{positives}}"
+    },
+    "metrics": {
+      "auc": "AUC (95% CI)",
+      "prAuc": "PR-AUC",
+      "f1": "F1",
+      "precision": "Precision",
+      "recall": "Recall",
+      "brier": "Brier"
+    },
+    "roc": {
+      "title": "ROC curve",
+      "label": "ROC curves: ML AUC {{ml}}, rules AUC {{rules}}",
+      "x": "False alarm rate"
+    },
+    "coefficients": {
+      "title": "Feature contribution",
+      "hint": "Model weights on standardized features.",
+      "raises": "raises risk",
+      "lowers": "lowers risk"
+    },
+    "features": {
+      "cum_gpa": "Cumulative GPA",
+      "gpa_change": "GPA change",
+      "attendance": "Attendance",
+      "prior_debts": "Past academic debts",
+      "rk1_mean": "Average MT1",
+      "rk1_missing": "MT1 not taken",
+      "points": "Achievement points"
+    },
+    "matrix": {
+      "title": "Agreement of the methods",
+      "caption": "Rows: level by rules, columns: level by model",
+      "corner": "Rules ↓ / ML →",
+      "summary": "Matched {{agree}} of {{total}} ({{percent}}%)",
+      "agree": "the methods agree",
+      "differ": "the methods differ"
+    },
+    "disagreements": {
+      "title": "Disagreements",
+      "student": "Student",
+      "group": "Group",
+      "rules": "Rules",
+      "ml": "ML model",
+      "empty": "The methods rate everyone the same"
+    }
+  },
+  "import": {
+    "title": "Import from Excel",
+    "description": "Upload students, grades and attendance from an .xlsx file. The file is checked first and only then saved.",
+    "stepsLabel": "Import steps",
+    "steps": {
+      "kind": "What to upload",
+      "upload": "File",
+      "preview": "Check",
+      "result": "Result"
+    },
+    "kinds": {
+      "students": "Students",
+      "grades": "Grades",
+      "attendance": "Attendance"
+    },
+    "hints": {
+      "students": "Columns: email, full_name, group, student_number. A student with an existing email is updated; new students get a password.",
+      "grades": "Columns: student_number, subject_code, semester, kind, score. Uploading the same file again changes nothing.",
+      "attendance": "Columns: student_number, subject_code, semester, date, status. Uploading the same file again changes nothing."
+    },
+    "kind": {
+      "title": "What to upload",
+      "label": "Data type"
+    },
+    "template": "Download the template",
+    "next": "Next",
+    "back": "Back",
+    "upload": {
+      "title": "File: {{kind}}",
+      "limits": ".xlsx format, up to 2 MB and 5000 rows. The first row is the headers.",
+      "choose": "Choose a file",
+      "checking": "Checking…"
+    },
+    "fileErrors": {
+      "invalid": "This is not an .xlsx file or it lacks the required columns.",
+      "required": "Choose a file.",
+      "too_long": "The file is larger than 2 MB.",
+      "too_many_rows": "The file has more than 5000 rows."
+    },
+    "preview": {
+      "title": "Check: {{file}}",
+      "ok": "No errors. The data is not saved yet: press “Save”.",
+      "another": "Choose another file",
+      "commit": "Save",
+      "committing": "Saving…",
+      "errors": "Errors in the file: {{count}}. Fix the file and upload it again.",
+      "empty": "The file has no data rows. Add rows under the header and upload the file again."
+    },
+    "counts": {
+      "rows": "Rows",
+      "created": "Will be created",
+      "updated": "Will be updated",
+      "unchanged": "Unchanged"
+    },
+    "errors": {
+      "row": "Row",
+      "column": "Column",
+      "problem": "Problem"
+    },
+    "codes": {
+      "required": "Not filled in",
+      "invalid": "Invalid value",
+      "unknown": "Not found in the system",
+      "duplicate": "Duplicate in the file",
+      "conflict": "Conflicts with existing data",
+      "out_of_range": "Outside the allowed range",
+      "no_offering": "The subject is not taught to the student's group in this semester",
+      "ambiguous": "Ambiguous: several records match",
+      "missing_column": "This column is missing from the file",
+      "too_many_new_accounts": "Too many new accounts at once (maximum 1000)"
+    },
+    "result": {
+      "title": "Done",
+      "summary": "Created: {{created}}, updated: {{updated}}, unchanged: {{unchanged}}.",
+      "again": "Upload more"
+    },
+    "credentials": {
+      "once": "The passwords of new students are shown once. Download the file now: they cannot be viewed later.",
+      "email": "Email",
+      "name": "Name",
+      "password": "Password",
+      "download": "Download CSV",
+      "leaveTitle": "Leave without saving the passwords?",
+      "leaveText": "The passwords of new students will not be shown anywhere else. Download the CSV before continuing.",
+      "leaveConfirm": "Leave without saving"
+    }
+  }
+}

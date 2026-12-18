@@ -1,0 +1,50 @@
+{
+  "loading": "Loading…",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "save": "Save",
+  "backHome": "Back to home",
+  "homeOf": "Home: {{role}}",
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "label": "Language",
+    "ru": "Русский",
+    "kk": "Қазақша",
+    "en": "English"
+  },
+  "roles": {
+    "STUDENT": "Student",
+    "TEACHER": "Teacher",
+    "ADVISOR": "Advisor",
+    "DEAN": "Dean's office"
+  },
+  "table": {
+    "empty": "No data",
+    "rangeOf": "{{from}}–{{to}} of {{total}}",
+    "prev": "Previous",
+    "next": "Next",
+    "sortBy": "Sort by: {{column}}"
+  },
+  "saved": "Saved",
+  "demoData": "Demo data",
+  "removeTag": "Remove “{{tag}}”",
+  "removeFile": "Remove",
+  "dropzoneHint": "Drop a file here (PDF, PNG or JPG, up to 5 MB)",
+  "uploading": "Uploading file",
+  "semester": {
+    "label": "Semester",
+    "current": "{{name}} (current)"
+  },
+  "riskMethod": {
+    "RULES": "Rules",
+    "ML": "ML model",
+    "hintML": "The level was calculated by the ML model",
+    "mlProbability": "ML model: risk probability {{percent}}%"
+  }
+}

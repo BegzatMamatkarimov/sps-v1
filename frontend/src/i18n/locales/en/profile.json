@@ -1,0 +1,25 @@
+{
+  "title": "Profile",
+  "account": {
+    "title": "Account",
+    "email": "Email",
+    "role": "Role",
+    "group": "Group",
+    "studentNumber": "Student number"
+  },
+  "preferences": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme"
+  },
+  "password": {
+    "title": "Password",
+    "current": "Current password",
+    "new": "New password",
+    "newHint": "At least 8 characters",
+    "repeat": "Repeat the new password",
+    "submit": "Change password",
+    "wrongCurrent": "The current password is wrong",
+    "changed": "Password changed"
+  }
+}

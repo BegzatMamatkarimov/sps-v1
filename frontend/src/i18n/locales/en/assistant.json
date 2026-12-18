@@ -1,0 +1,67 @@
+{
+  "title": "Assistant",
+  "newChat": "New chat",
+  "history": "Chat history",
+  "sessions": {
+    "title": "Chats",
+    "untitled": "New chat",
+    "empty": "No chats yet",
+    "menu": "Chat actions",
+    "delete": "Delete",
+    "deleteTitle": "Delete the chat?",
+    "deleteDescription": "All messages in this chat will be deleted permanently.",
+    "deleted": "Chat deleted"
+  },
+  "empty": {
+    "title": "Ask about your studies",
+    "hint": "The assistant answers using your data in SPS.",
+    "suggestionsLabel": "Example questions"
+  },
+  "suggestions": {
+    "student": [
+      "How can I raise my GPA?",
+      "Am I at risk?",
+      "Which hackathons suit me?",
+      "How can I move up in the ranking?"
+    ],
+    "teacher": [
+      "Who is at risk in my groups?",
+      "Attendance summary for my subjects",
+      "Which upcoming events can I recommend?"
+    ]
+  },
+  "composer": {
+    "label": "Message",
+    "placeholder": "Type your question…",
+    "send": "Send",
+    "stop": "Stop",
+    "counter": "{{length}} / {{max}}",
+    "caption": "Answers are based on your data in SPS and may contain mistakes.",
+    "model": "Answer model",
+    "auto": "Auto"
+  },
+  "tool": {
+    "default": "Looking at your data…",
+    "get_my_performance": "Looking at grades and attendance…",
+    "get_my_rating": "Looking at the ranking…",
+    "get_my_risk": "Assessing risk…",
+    "get_my_achievements": "Looking at achievements…",
+    "list_events": "Searching for events…",
+    "get_students_at_risk": "Checking students at risk…",
+    "get_offering_stats": "Calculating subject statistics…"
+  },
+  "message": {
+    "you": "You",
+    "assistant": "Assistant",
+    "model": "Model: {{model}}",
+    "copy": "Copy the answer",
+    "copied": "Copied",
+    "copyFailed": "Could not copy"
+  },
+  "errors": {
+    "ai_unavailable": "The assistant is unavailable right now",
+    "rate_limited": "Message limit reached, please try again later",
+    "generic": "Could not send the message",
+    "retry": "Retry"
+  }
+}

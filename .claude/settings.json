@@ -1,0 +1,51 @@
+{
+  "model": "sonnet",
+  "permissions": {
+    "allow": [
+      "Bash(make *)",
+      "Bash(go *)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "Bash(psql *)",
+      "Bash(docker compose *)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git checkout *)",
+      "Bash(git switch *)",
+      "Bash(git fetch *)",
+      "Bash(git merge *)",
+      "Bash(git worktree *)",
+      "Bash(gh pr *)",
+      "Bash(curl *)",
+      "Bash(jq *)",
+      "Bash(./scripts/*)",
+      "Bash(bash scripts/*)",
+      "Bash(apt-get install *)",
+      "Bash(sudo apt-get install *)",
+      "Bash(kill *)",
+      "Bash(pg_isready *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Bash(git push --force *)",
+      "Bash(git reset --hard *)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/scripts/cloud-setup.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
